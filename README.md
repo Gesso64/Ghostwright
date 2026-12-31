@@ -33,7 +33,10 @@ It is an add-on to Forgematica, the Forge and NeoForge port of Litematica. It ru
 - **Shows its work.** The ghost grows step by step while the assistant builds.
 - **Offers ideas.** Ask for "3 different towers" and flip through them in the same spot.
 - **Changes only a part.** Mark one piece of a build and only that is redesigned.
-- **Uses what you have.** It can keep to the blocks in your inventory and nearby chests, or match the style of something you built.
+- **Uses what you have.** It can keep to the blocks in your inventory and nearby chests, or match the style of something you built. Pieces you saved, such as a lamp post, can go into any build.
+- **Takes pictures.** Drop one on the window to show what you mean.
+- **Shares builds.** Save one as a small file, or send it to another player on servers that have the mod.
+- **Helps you gather.** It turns a build into a list of raw materials and shows which chests to go to.
 - **Works with other mods.** Tick the mods whose blocks it may use.
 - **Checks designs.** It looks for floating parts, blocked doors, sealed rooms and dark floors.
 
@@ -53,7 +56,7 @@ Made on Windows. It may work on macOS and Linux, but nobody has tried that yet.
 
 1. Install [Claude Code](https://code.claude.com/docs) or [Codex](https://developers.openai.com/codex), and log in. You need an account with one of them, and builds count towards its usage.
 2. Put [Forgematica](https://modrinth.com/mod/forgematica) and MaFgLib for your Minecraft version in the `mods` folder.
-3. Download the Ghostwright jar for your Minecraft version from [Releases](../../releases) and put it in `mods` as well. It goes on your own game only, not on the server.
+3. Download the Ghostwright jar for your Minecraft version from [Releases](../../releases) and put it in `mods` as well. It goes in your own game. A server only needs it if players want to send builds to each other.
 
 Coming from Claude Schematics, the old name of this mod? Remove the old jar first. Your settings and builds are taken over at the first start.
 
@@ -66,7 +69,8 @@ Coming from Claude Schematics, the old name of this mod? Remove the old jar firs
 
 ## What leaves your PC
 
-- Your message goes to Anthropic or OpenAI through the program you installed. With it go the blocks in and around the marked area, pictures drawn from them, and what the assistant needs to know, such as the blocks you carry if you ask it to use only those.
+- Your message goes to Anthropic or OpenAI through the program you installed. With it go the blocks in and around the marked area, pictures drawn from them, and what the assistant needs to know, such as the blocks you carry, if you ask it to use only those, and any pictures or saved pieces you added.
+- A build you send to another player goes through the Minecraft server you are on. It has the blocks and the name, and where it stands if you leave that on. Your chat never goes along.
 - The mod never sees your login. It starts the program with its commands and file tools switched off, so the assistant can only look at the area and design in the ghost. One exception: older Codex versions can still open picture files on your PC.
 - Conversations and designs are saved in your game folder, in `config/ghostwright` and `schematics/ghostwright`. Claude Code and Codex also keep their own history.
 
