@@ -4,9 +4,27 @@
 
 Ghostwright is a client-side Minecraft mod. Mark a place in your world, say what you want there, and an AI assistant designs it to fit the land. The design appears in the world as a hologram (a "ghost") that you build yourself, or paste in creative.
 
+![A sandstone town with a tall clock tower climbing a cliff beside a lake](images/town-4-built.jpg)
+
+*An old savanna village turned into a cliffside town. One message, 10 minutes, 28,313 blocks, then pasted in creative.*
+
 It is an add-on to Forgematica, the Forge and NeoForge port of Litematica. It runs Claude Code or OpenAI's Codex, whichever you have installed on your PC.
 
 > Unofficial: not made or approved by Anthropic, OpenAI or Mojang.
+
+## How that town was made
+
+**1. Mark the place.** The outline follows the hills, and you can still move each side.
+
+![A savanna village on a cliff with a green outline around it and a message that says 100 x 100](images/town-1-marked.jpg)
+
+**2. Say what you want.** The message began with "Completely overhaul this whole area. Turn the scattered village into one grand cliffside town that climbs from the water to the hilltop." The ghost grows while Claude works. Blue is what gets built, and pink and red mark what has to go or change.
+
+![A half-finished hologram of bridges, stairs and a tower over the old village](images/town-2-growing.jpg)
+
+**3. Get the ghost.** Build along it by hand, ask for changes, or paste it in creative like here.
+
+![The finished hologram of the town with the message Build ready, 28,313 blocks](images/town-3-ghost.jpg)
 
 ## What it does
 
