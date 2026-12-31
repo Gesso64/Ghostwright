@@ -1,0 +1,22 @@
+Ghostwright
+Copyright (c) 2026 RB. All rights reserved.
+
+You may:
+- download Ghostwright and play with it, free of charge
+- include the unchanged jar in modpacks, as long as the pack names Ghostwright
+  and links to its official page
+- make and publish videos, streams and screenshots with it, also for money
+- do whatever you like with what you build and the schematics you make
+
+Without written permission you may not:
+- upload the jar anywhere else, apart from modpacks as described above
+- sell it, or put it behind a paywall or an advertising link
+- publish changed versions of it
+
+Ghostwright comes as it is, without any warranty. As far as the law allows, the
+author is not liable for damage that comes from using it, including lost worlds
+or builds and what the AI services you use it with may charge you.
+
+Ghostwright needs other programs and mods that are not part of it and have their
+own terms: Forgematica, MaFgLib, Minecraft, Claude Code and Codex.
+It is unofficial, and not made or approved by Anthropic, OpenAI or Mojang.

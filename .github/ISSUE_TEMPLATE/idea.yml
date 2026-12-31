@@ -1,0 +1,11 @@
+name: An idea
+description: Something you would like Ghostwright to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+      description: Say what you were building and what was missing or awkward. That helps more than a finished solution.
+    validations:
+      required: true

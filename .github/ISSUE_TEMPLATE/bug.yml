@@ -1,0 +1,71 @@
+name: Something went wrong
+description: The game crashed, or Ghostwright did something it shouldn't
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everything you write here is public. Logs can contain your Windows user name, your player name and server addresses, so look through them first.
+  - type: input
+    id: version
+    attributes:
+      label: Ghostwright version
+      description: It is in the name of the jar.
+      placeholder: 0.18.0
+    validations:
+      required: true
+  - type: dropdown
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      options:
+        - 1.19.2 (Forge)
+        - 1.20.1 (Forge)
+        - 1.20.1 (NeoForge)
+        - 1.21.1 (NeoForge)
+    validations:
+      required: true
+  - type: dropdown
+    id: assistant
+    attributes:
+      label: Who was building?
+      options:
+        - Claude Code
+        - Codex
+        - It happened before that
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you typed in the chat, and what you expected instead. You can drag screenshots in here.
+    validations:
+      required: true
+  - type: input
+    id: pack
+    attributes:
+      label: Modpack
+      description: Its name, or the other mods you use.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag `logs/latest.log` from your game folder in here. After a crash, also the newest file from `crash-reports`.
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send it
+      options:
+        - label: I looked through what I attached, and nothing private is in it
+          required: true
